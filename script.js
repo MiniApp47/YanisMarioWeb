@@ -89,8 +89,8 @@ const appData = [
                 image: 'CategEx.png',
                 description: 'Pour plus venez en privé 📩',
                 tarifs: [
-                    { weight: '5', price: 40.00 },
-                    { weight: '10', price: 80.00 }
+                    { weight: '5', price: 50.00 },
+                    { weight: '10', price: 90.00 }
                 ]
             }
         ]
